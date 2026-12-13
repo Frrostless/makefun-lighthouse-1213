@@ -1,9 +1,9 @@
 import os
 
 # Lighthouse keeper last message entry: writes the entry text to entry.txt.
-# Version v2.
+# Version v3.
 
-ENTRY = "To the relief keeper: the third stair complains, the gulls nest where the paint peels, and the light sticks at the second turn if you rush it. Don't rush it. I kept it for the fishing boats first, then for my wife's brother, then just because stopping felt like lying. The sea never once thanked me. I find I don't mind. Lock up when you leave. I never did."
+ENTRY = "To my daughter, if the company forwards this: I kept the light because your mother once said a steady thing was worth more than a bright one. She meant me, I think. I tried to be both and managed one. The house is yours, the logbooks too; the sea can keep the rest. Don't climb up here to grieve. Watch from the shore. It looks kinder from the shore. Everything does."
 
 assert 1 <= len(ENTRY) <= 500, len(ENTRY)
 
